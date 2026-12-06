@@ -2,7 +2,7 @@
 // A "page object": one class per page, holding that page's locators and actions.
 // Put this file in a folder called "pages" in your project.
 
-class LoginPage {
+export class LoginPage {
   static users =["standard_user",
 "locked_out_user",
 "problem_user",
@@ -33,5 +33,5 @@ class LoginPage {
   }
 }
 
-module.exports = { LoginPage };
+// module.exports = { LoginPage };
 // export default new LoginPage

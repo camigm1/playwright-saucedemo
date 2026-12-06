@@ -1,7 +1,7 @@
 import { LoginPage } from "./LoginPage";
 
-class Menu extends LoginPage{
-    construct(page){
+export class Menu extends LoginPage{
+    constructor(page){
         super(page)
         this.openMenu = page.locator('#react-burger-menu-btn')
         this.closeMenu = page.locator("#react-burger-cross-btn")
@@ -17,4 +17,3 @@ class Menu extends LoginPage{
 }
 
 
-module.exports = {Menu}
