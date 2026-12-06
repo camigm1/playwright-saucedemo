@@ -14,6 +14,10 @@ export class Menu extends LoginPage{
         this.logout = page.locator('[data-test="logout-sidebar-link"]')
         this.resetApp = page.locator('[data-test="reset-sidebar-link"]')
     }
+
+    // async open(){
+
+    // }
 }
 
 
